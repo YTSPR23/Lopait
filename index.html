@@ -1,11 +1,174 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lopait</title>
+    <title>Uji Coba Website Desa </title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <H1> Halo Word</H1>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span>🏡</span>
+                <div>
+                    <h2>DESA Uji Coba</h2>
+                    <small>Website Resmi Pemerintah Desa</small>
+                </div>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#profil">Profil Desa</a></li>
+                <li><a href="#berita">Berita</a></li>
+                <li><a href="#potensi">Potensi Desa</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Selamat Datang di Desa Makmur</h1>
+            <p>
+                Bersama membangun desa yang maju,
+                mandiri, sejahtera dan berbudaya.
+            </p>
+            <a href="#profil" class="btn">Jelajahi Desa</a>
+        </div>
+    </section>
+
+    <!-- SAMBUTAN -->
+    <section class="sambutan" id="profil">
+        <h2>Profil Desa</h2>
+        <p class="subtitle">Mengenal lebih dekat Desa Uji Coba</p>
+
+        <div class="profil-container">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"
+                 alt="Pemandangan desa">
+
+            <div>
+                <h3>Tentang Desa Uji Coba</h3>
+                <p>
+                    Desa Uji Coba merupakan desa yang memiliki
+                    keindahan alam, budaya, dan masyarakat
+                    yang menjunjung tinggi gotong royong.
+                    Kami terus berupaya meningkatkan pelayanan
+                    dan pembangunan demi kesejahteraan masyarakat.
+                </p>
+                <a href="#kontak" class="btn">Hubungi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATISTIK -->
+    <section class="statistik">
+        <div class="stat-card">
+            <h2>3.500</h2>
+            <p>Jumlah Penduduk</p>
+        </div>
+        <div class="stat-card">
+            <h2>850</h2>
+            <p>Jumlah KK</p>
+        </div>
+        <div class="stat-card">
+            <h2>12</h2>
+            <p>Jumlah Dusun</p>
+        </div>
+        <div class="stat-card">
+            <h2>450 Ha</h2>
+            <p>Luas Wilayah</p>
+        </div>
+    </section>
+
+    <!-- BERITA -->
+    <section class="berita" id="berita">
+        <h2>Berita dan Kegiatan Desa</h2>
+        <p class="subtitle">Informasi terbaru dari desa kami</p>
+
+        <div class="berita-container">
+            <div class="berita-card">
+                <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=600"
+                     alt="Gotong royong">
+                <div class="card-content">
+                    <small>12 Desember 2026</small>
+                    <h3>Kegiatan Gotong Royong</h3>
+                    <p>Masyarakat bersama-sama membersihkan lingkungan desa.</p>
+                </div>
+            </div>
+
+            <div class="berita-card">
+                <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=600"
+                     alt="Lingkungan desa">
+                <div class="card-content">
+                    <small>10 Desember 2026</small>
+                    <h3>Pembangunan Infrastruktur</h3>
+                    <p>Peningkatan fasilitas umum untuk masyarakat desa.</p>
+                </div>
+            </div>
+
+            <div class="berita-card">
+                <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=600"
+                     alt="Pertanian">
+                <div class="card-content">
+                    <small>08 Desember 2026</small>
+                    <h3>Program Pertanian Desa</h3>
+                    <p>Mendukung petani lokal untuk meningkatkan hasil panen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POTENSI -->
+    <section class="potensi" id="potensi">
+        <h2>Potensi Desa</h2>
+        <p class="subtitle">Kekayaan dan keunggulan desa kami</p>
+
+        <div class="potensi-container">
+            <div class="potensi-card">
+                <span>🌾</span>
+                <h3>Pertanian</h3>
+                <p>Hasil pertanian unggulan masyarakat desa.</p>
+            </div>
+
+            <div class="potensi-card">
+                <span>🏞️</span>
+                <h3>Wisata Alam</h3>
+                <p>Keindahan alam yang berpotensi menjadi wisata.</p>
+            </div>
+
+            <div class="potensi-card">
+                <span>🛍️</span>
+                <h3>UMKM</h3>
+                <p>Produk lokal dan usaha kreatif masyarakat.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="kontak" id="kontak">
+        <h2>Hubungi Pemerintah Desa</h2>
+        <p>Silakan hubungi kami untuk informasi dan pelayanan desa.</p>
+
+        <div class="kontak-info">
+            <p>📍 Alamat: Desa Uji Coba, Indonesia</p>
+            <p>📞 Telepon: 08xxxxxxxxxx</p>
+            <p>✉️ Email: desaujicoba@email.com</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Pemerintah Desa Uji coba. Semua Hak Dilindungi.</p>
+        <p>Dibuat dengan AI untuk pelayanan masyarakat desa.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
